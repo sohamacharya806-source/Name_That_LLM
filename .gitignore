@@ -10,3 +10,4 @@ submission.parquet
 *.npy
 *.pt
 *.safetensors
+*:Zone.Identifier
